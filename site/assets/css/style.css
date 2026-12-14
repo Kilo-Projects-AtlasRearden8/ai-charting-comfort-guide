@@ -1,0 +1,144 @@
+/* AI Charting Comfort Guide &mdash; Asdale Dynamics, LLC */
+:root {
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --muted: #4b5563;
+  --accent: #0d6efd;
+  --border: #e5e7eb;
+  --warning: #fff3cd;
+  --warning-text: #7a5c00;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.wrapper { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 24px 0;
+}
+
+.site-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.site-tagline {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 6px;
+}
+
+.site-credit {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+.site-nav {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 12px 0;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+}
+
+.nav-list a:hover { background: #f3f4f6; border-color: var(--border); }
+
+main { padding: 24px 0; }
+
+.guide-page h2 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+}
+
+.guide-page h3 {
+  font-size: 1.1rem;
+  margin: 20px 0 8px;
+  color: var(--accent);
+}
+
+.guide-page p { margin-bottom: 12px; }
+
+.guide-page ul, .guide-page ol { margin-bottom: 14px; padding-left: 22px; }
+
+.guide-page li { margin-bottom: 6px; }
+
+.prompt-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background: var(--surface);
+}
+
+.prompt-card h3 { margin-top: 0; color: var(--text); }
+
+pre {
+  background: #f3f4f6;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px 14px;
+  overflow-x: auto;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+
+code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+
+.callout {
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 18px 0;
+}
+
+.callout.warning {
+  background: var(--warning);
+  border-left: 4px solid var(--warning-text);
+}
+
+.callout.warning p { margin: 0; font-weight: 600; color: var(--warning-text); }
+
+.page-footer {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.page-footer a { color: var(--accent); text-decoration: none; }
+
+@media (max-width: 480px) {
+  .wrapper { padding: 0 12px; }
+  .site-title { font-size: 1.25rem; }
+  pre { font-size: 0.82rem; }
+}

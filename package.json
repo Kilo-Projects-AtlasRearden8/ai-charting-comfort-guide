@@ -1,0 +1,13 @@
+{
+  "name": "ai-charting-comfort-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual and static site for nurses and healthcare aides using AI to ease charting (education only, never medical advice). Published by Asdale Dynamics, LLC.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
