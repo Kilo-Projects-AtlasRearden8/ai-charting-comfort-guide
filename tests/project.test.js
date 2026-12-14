@@ -96,3 +96,22 @@ test('every docs file has an H1 heading', (t) => {
     t.assert.ok(/^# /.test(text), `${file} must start with an H1 heading`);
   }
 });
+
+test('every site HTML page has valid document structure', (t) => {
+  const pages = fs.readdirSync(path.join(root, 'site')).filter((f) => f.endsWith('.html'));
+  for (const page of pages) {
+    const html = read(`site/${page}`);
+    t.assert.ok(html.includes('<!DOCTYPE html>'), `${page} must have DOCTYPE`);
+    t.assert.ok(html.includes('<html'), `${page} must have <html>`);
+    t.assert.ok(html.includes('<head'), `${page} must have <head>`);
+    t.assert.ok(html.includes('<body'), `${page} must have <body>`);
+    t.assert.ok(html.includes('</body>'), `${page} must close </body>`);
+    t.assert.ok(html.includes('</html>'), `${page} must close </html>`);
+  }
+});
+
+test('CSS contains a print media query for printable templates', (t) => {
+  const css = read('site/assets/css/style.css');
+  t.assert.ok(css.includes('@media print'), 'CSS must include @media print for printable templates');
+});
+

@@ -1,19 +1,29 @@
 # AI Charting Comfort Guide
 
-A beginner-friendly manual and static website that helps nurses, licensed practical nurses, and certified nursing assistants (healthcare aides) use AI to make charting and documentation easier.
+A friendly, beginner-friendly manual and static website that helps nurses, licensed practical nurses, and certified nursing assistants (healthcare aides) use AI to make charting and documentation easier.
 
-**Education only &mdash; never medical advice.**
+**Education only — never medical advice.**
 
 Published by Asdale Dynamics, LLC. Copyright (c) 2026 Asdale Dynamics, LLC.
+
+## Who this is for
+
+This guide is written for nurses, LPNs, and CNAs who finish long shifts and still have charting to do. If you've ever stayed late (or taken notes home) trying to remember exactly what happened at 2 p.m. on a busy shift, this guide is for you.
+
+It assumes no experience with AI. Everything is written in plain English, step by step, like a friend would explain it — never condescending, never rushed.
+
+## Why this exists
+
+Charting after a long shift is hard. It's easy to forget details, mix up times, or leave gaps when you're tired. AI can't do your charting for you, and it should never make clinical decisions. But it can help you turn rough shift notes into clear, complete documentation faster — so you can finish charting and get home to your family.
 
 ## What this is
 
 - Plain-English prompts for common charting tasks (progress notes, handoffs, tone fixes, body-system organization)
 - Printable note templates (daily progress note, end-of-shift handoff, incident/observation note, CNA daily care log)
-- A one-page printable cheat sheet
-- Safety guidance: never enter real patient details, follow facility policy, AI is not a clinician
+- A one-page printable cheat sheet to keep at your workstation
+- Safety guidance: never enter real patient details, follow your facility's policy, AI is not a clinician
 - A static HTML site you can open in any browser, no internet required after download
-- A docs folder with the full manual in Markdown
+- The full manual in Markdown under `docs/`
 
 ## What this is not
 
@@ -42,11 +52,13 @@ npx serve site
 Read the manual in Markdown:
 
 ```bash
-# View the docs on this computer
+# See what's available
 ls docs
 # then open any file, for example:
 # open docs/02-safe-ai-use.md
 ```
+
+Start with **Safe AI Use** (`docs/02-safe-ai-use.md`) before you type anything into an AI tool.
 
 Run the automated tests:
 
@@ -58,7 +70,7 @@ node --test
 npm test
 ```
 
-Print the cheat sheet from `site/cheat-sheet.html` or `docs/05-cheat-sheet.md` and keep it at your workstation.
+Print the cheat sheet (`site/cheat-sheet.html` or `docs/05-cheat-sheet.md`) and keep it nearby at work.
 
 ## Contents
 
@@ -96,11 +108,13 @@ ai-charting-comfort-guide/
 - Use de-identified labels like Patient A or Resident 1.
 - Check that your facility allows AI use before charting with AI.
 - Review every AI-generated word before you sign off on a note.
-- AI is for wording and organization only &mdash; never clinical decisions.
+- AI is for wording and organization only — never clinical decisions.
 
-## Credit
+## About Asdale Dynamics, LLC
 
-This guide is published by Asdale Dynamics, LLC, a beginner-friendly AI education company focused on books, guides, and practical tools. Copyright (c) 2026 Asdale Dynamics, LLC.
+This guide is published by Asdale Dynamics, LLC, a beginner-friendly AI education company founded by Dylan Asdale, a registered nurse turned AI author. Dylan explains AI "like a friend would" — plain English, step by step, never condescending — in his book *The Massive AI Manual* and on his hub site dylanasdale.github.io.
+
+Asdale Dynamics, LLC focuses on practical, tested tools and guides that nurses, authors, and small-business owners can actually use. Copyright (c) 2026 Asdale Dynamics, LLC.
 
 ## License
 
